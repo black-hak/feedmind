@@ -1,0 +1,29 @@
+# ─────────────────────────────────────────────────────────────────
+# FeedMind — Feed List Example
+# Copy this file to feeds.txt and customize it.
+# One URL per line. Lines starting with # are comments.
+# ─────────────────────────────────────────────────────────────────
+
+# ── CVE & Vulnerability Databases ────────────────────────────────
+https://nvd.nist.gov/vuln/data-feeds/JSON_FEED
+https://www.cisa.gov/cybersecurity-advisories/feed
+https://www.exploit-db.com/rss.xml
+https://packetstormsecurity.com/files/feed/
+
+# ── Threat Intel & Security Blogs ────────────────────────────────
+https://krebsonsecurity.com/feed/
+https://www.bleepingcomputer.com/feed/
+https://www.schneier.com/feed/atom/
+https://therecord.media/feed
+https://www.darkreading.com/rss.xml
+
+# ── GitHub Releases (tools you depend on) ────────────────────────
+https://github.com/aquasecurity/trivy/releases.atom
+https://github.com/hashicorp/vault/releases.atom
+https://github.com/anchore/grype/releases.atom
+https://github.com/projectdiscovery/nuclei/releases.atom
+https://github.com/suricata-ids/suricata/releases.atom
+
+# ── Tech News (optional) ─────────────────────────────────────────
+https://news.ycombinator.com/rss
+https://lobste.rs/rss

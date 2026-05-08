@@ -1,0 +1,15 @@
+# Environment — NEVER commit your real credentials
+.env
+
+# Runtime data
+data/
+feeds.txt
+
+# Build artifacts
+feedmind
+*.exe
+
+# IDE
+.vscode/
+.idea/
+*.swp
